@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية - باقي | Baqy Privacy Policy</title>
+<style>
+  :root { --bg:#F8F6F1; --fg:#1F2A26; --muted:#5B6B65; --green:#2F6B5A; --card:#FFFFFF; --line:#E3EEE9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#10181A; --fg:#E7EFEC; --muted:#A5B4AE; --green:#5CA390; --card:#17231F; --line:#223630; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif; line-height:1.9; }
+  main { max-width:820px; margin:0 auto; padding:24px 16px 64px; }
+  header { padding:8px 0 16px; border-bottom:2px solid var(--line); margin-bottom:24px; }
+  h1 { font-size:1.7rem; color:var(--green); margin:0 0 4px; }
+  h2 { font-size:1.2rem; color:var(--green); margin:28px 0 6px; }
+  p, li { font-size:1rem; }
+  ul { padding-inline-start:22px; }
+  .muted { color:var(--muted); font-size:.9rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:4px 18px 18px; margin-bottom:28px; }
+  a { color:var(--green); }
+  nav a { margin-inline-end:14px; font-weight:600; }
+  [dir="ltr"] { text-align:left; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>سياسة الخصوصية | Privacy Policy</h1>
+  <p class="muted">تطبيق «باقي» (Baqy) · آخر تحديث: 15 ديسمبر 2026 · Last updated: December 15, 2026</p>
+  <nav><a href="#ar">العربية</a><a href="#en">English</a><a href="delete-account.html">حذف الحساب / Delete account</a></nav>
+</header>
+
+<!-- ============ ARABIC ============ -->
+<section id="ar" class="card">
+<h2>من نحن</h2>
+<p>«باقي» تطبيق أندرويد لتتبّع المصاريف والدخل والديون والأهداف والجمعيات الشخصية. هذه السياسة توضّح أي بيانات يستخدمها التطبيق وكيف نحميها وكيف تتحكم فيها. للتواصل: <a href="mailto:baqy.app.support@gmail.com">baqy.app.support@gmail.com</a></p>
+
+<h2>البيانات التي يتعامل معها التطبيق</h2>
+<ul>
+  <li><strong>بيانات حساب جوجل:</strong> عند تسجيل الدخول بحساب جوجل يستلم التطبيق الاسم والبريد الإلكتروني ومعرّف الحساب (UID) وصورة الملف الشخصي. تُستخدم فقط لتسجيل دخولك وربط نسختك الاحتياطية بحسابك.</li>
+  <li><strong>بياناتك المالية:</strong> المصاريف والدخل والتصنيفات والميزانيات والأهداف والتذكيرات والديون والدخل المتوقع والجمعيات. تُحفظ على جهازك في قاعدة بيانات مشفّرة.</li>
+  <li><strong>النسخة الاحتياطية السحابية:</strong> يرفع التطبيق نسخة من بياناتك المذكورة أعلاه إلى Google Cloud Firestore في مساحة خاصة بحسابك، لتتمكن من استرجاعها على جهاز جديد أو بعد إعادة التثبيت. قواعد الحماية تسمح لحسابك وحده بقراءتها أو تعديلها، والنقل بين جهازك والسحابة مشفّر (HTTPS). النسخة غير مشفّرة بمفتاح خاص بك وحدك، وتُخزَّن لدى Google بحمايتها المعتادة للبيانات.</li>
+  <li><strong>التسجيل الصوتي:</strong> عندما تسجّل مصروفك بالصوت (من التطبيق أو من ودجت الشاشة الرئيسية) يُرسَل التسجيل إلى نماذج Gemini من Google عبر Firebase AI Logic لتحويل كلامك إلى مصروف. يُرسَل مع الصوت أسماء التصنيفات وقواعد التصنيف التي أضفتَها (حتى 50 قاعدة) ليصنّف بدقة. لا نرسل أسماء الديون أو الجمعيات أو معاملاتك السابقة. لا يحتفظ التطبيق بالتسجيل: يُحذف الملف المؤقت من جهازك فور نجاح الحفظ، وإذا فشل الإرسال (مثلًا لانقطاع الإنترنت) يبقى مؤقتًا على جهازك حتى تعيد المحاولة أو تتجاهله. معالجة Google للتسجيل خاضعة لشروطها وسياسة الخصوصية الخاصة بها.</li>
+  <li><strong>التحقق من سلامة التطبيق:</strong> نستخدم Firebase App Check وPlay Integrity للتأكد أن الطلبات تأتي من التطبيق الأصلي، وقد ترسل هذه الخدمات إشارات أمان عن الجهاز والتطبيق ومعرّف تثبيت Firebase.</li>
+  <li><strong>على جهازك فقط:</strong> الرقم السري (PIN) يُخزَّن بصيغة مجزّأة (PBKDF2) مع قيمة عشوائية ولا يغادر جهازك أبدًا. البصمة/الوجه تتولاها خدمة النظام ولا يستلمها التطبيق. الإعدادات وعدّاد التسجيلات الصوتية اليومي يُحفظان على الجهاز.</li>
+</ul>
+
+<h2>ما لا نفعله</h2>
+<ul>
+  <li>لا توجد إعلانات، ولا أدوات تحليلات أو تتبّع، ولا تقارير أعطال.</li>
+  <li>لا نبيع بياناتك ولا نشاركها مع أي جهة سوى خدمات Google وFirebase اللازمة لعمل التطبيق (تسجيل الدخول، التخزين السحابي، تحليل الصوت، التحقق من التطبيق).</li>
+  <li>لا نكتب بياناتك المالية أو صوتك أو نصوصك في سجلات التطبيق.</li>
+</ul>
+
+<h2>الإشعارات والصلاحيات</h2>
+<ul>
+  <li><strong>الميكروفون:</strong> فقط عند بدء تسجيل صوتي بنفسك، من داخل التطبيق أو من الودجت (يعمل الودجت كخدمة تسجيل قصيرة ظاهرة بإشعار).</li>
+  <li><strong>الإشعارات:</strong> لتذكيرك بالمواعيد التي حدّدتَها، وتُجدول محليًا على جهازك.</li>
+  <li><strong>الإنترنت:</strong> لتسجيل الدخول والنسخ الاحتياطي وتحليل الصوت.</li>
+  <li><strong>بدء التشغيل:</strong> لإعادة جدولة تذكيراتك بعد إعادة تشغيل الجهاز.</li>
+  <li><strong>البصمة/الوجه:</strong> اختياري لقفل التطبيق.</li>
+</ul>
+
+<h2>الاحتفاظ بالبيانات وحذفها</h2>
+<ul>
+  <li>تبقى بياناتك على جهازك وفي نسختك السحابية إلى أن تحذفها أو تحذف حسابك.</li>
+  <li><strong>الحذف من داخل التطبيق:</strong> الإعدادات ← آخر الصفحة ← «حذف الحساب». يطلب التطبيق إعادة تسجيل الدخول بجوجل، ثم يحذف نسختك السحابية وحساب الدخول الخاص بك من Firebase، ثم يمسح كل بياناتك المحلية وتذكيراتك المجدولة.</li>
+  <li>ملفات PDF أو Excel التي صدّرتَها بنفسك وحفظتها خارج مساحة التطبيق (مثل مجلد التنزيلات) لا يمسحها التطبيق، ويمكنك حذفها يدويًا.</li>
+  <li>إن لم تعد تستطيع الوصول للتطبيق، راجع <a href="delete-account.html">صفحة طلب حذف الحساب</a>.</li>
+</ul>
+
+<h2>الأمان</h2>
+<p>قاعدة بياناتك المحلية مشفّرة، والرقم السري مجزّأ بخوارزمية بطيئة مع قيمة عشوائية خاصة بجهازك، ونقل البيانات مشفّر، وقواعد Firestore تمنع أي حساب من قراءة بيانات حساب آخر. مع ذلك لا يوجد نظام آمن بنسبة 100%، فننصحك بتفعيل التحقق بخطوتين على حساب جوجل وبقفل الجهاز.</p>
+
+<h2>الأطفال</h2>
+<p>التطبيق غير موجّه للأطفال دون 13 عامًا، ولا نجمع بياناتهم عن علم.</p>
+
+<h2>حقوقك</h2>
+<p>يمكنك في أي وقت الاطلاع على بياناتك داخل التطبيق، وتصديرها، وتعديلها، وحذفها كاملة. ولأي استفسار أو طلب بخصوص خصوصيتك راسلنا على <a href="mailto:baqy.app.support@gmail.com">baqy.app.support@gmail.com</a>.</p>
+
+<h2>التغييرات على هذه السياسة</h2>
+<p>قد نحدّث هذه السياسة عند إضافة ميزات جديدة، وسيظهر تاريخ آخر تحديث أعلى الصفحة.</p>
+</section>
+
+<!-- ============ ENGLISH ============ -->
+<section id="en" class="card" dir="ltr" lang="en">
+<h2>Who we are</h2>
+<p>Baqy («باقي») is an Android app for tracking personal expenses, income, debts, goals and gamaeyas (savings circles). This policy explains what data the app uses, how we protect it and how you control it. Contact: <a href="mailto:baqy.app.support@gmail.com">baqy.app.support@gmail.com</a></p>
+
+<h2>Data the app handles</h2>
+<ul>
+  <li><strong>Google account data:</strong> when you sign in with Google, the app receives your name, email address, account ID (UID) and profile photo URL. It is used only to sign you in and to tie your cloud backup to your account.</li>
+  <li><strong>Your financial data:</strong> expenses, income, categories, budgets, goals, reminders, debts, expected income and gamaeyas. It is stored on your device in an encrypted database.</li>
+  <li><strong>Cloud backup:</strong> the app uploads a copy of that data to Google Cloud Firestore, in a private area tied to your account, so you can restore it on a new device or after reinstalling. Security rules let only your signed-in account read or write it, and transfer is encrypted in transit (HTTPS). The backup is not encrypted with a key that only you hold; it is stored at Google with Google's standard protections.</li>
+  <li><strong>Voice recordings:</strong> when you record an expense by voice (in the app or from the home-screen widget), the recording is sent to Google's Gemini models through Firebase AI Logic to turn your speech into an expense. Together with the audio we send your category names and the classification rules you added (up to 50) so that it can classify correctly. We do not send debt names, gamaeya names or your past transactions. The app does not keep the recording: the temporary file on your device is deleted as soon as saving succeeds; if sending fails (for example you are offline) it stays temporarily on your device until you retry or discard it. Google's processing of the audio is governed by Google's own terms and privacy policy.</li>
+  <li><strong>App integrity checks:</strong> we use Firebase App Check and Play Integrity to verify requests come from the genuine app. These services may send device and app security signals and a Firebase installation ID.</li>
+  <li><strong>Only on your device:</strong> your PIN is stored as a salted hash (PBKDF2) and never leaves your device. Fingerprint/face unlock is handled by Android and the app never receives biometric data. Settings and the daily voice-recording counter are stored on the device.</li>
+</ul>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>No ads, no analytics or tracking tools, no crash-reporting tools.</li>
+  <li>We do not sell your data and do not share it with anyone other than the Google/Firebase services the app needs to work (sign-in, cloud storage, voice analysis, app verification).</li>
+  <li>We do not write your financial data, voice or text into app logs.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Microphone:</strong> only when you start a voice recording yourself, from the app or the widget (the widget runs a short recording service shown with a notification).</li>
+  <li><strong>Notifications:</strong> to remind you of the dates you set; reminders are scheduled locally on your device.</li>
+  <li><strong>Internet:</strong> for sign-in, backup and voice analysis.</li>
+  <li><strong>Run at startup:</strong> to reschedule your reminders after the device restarts.</li>
+  <li><strong>Biometrics:</strong> optional, to lock the app.</li>
+</ul>
+
+<h2>Retention and deletion</h2>
+<ul>
+  <li>Your data stays on your device and in your cloud backup until you delete it or delete your account.</li>
+  <li><strong>Delete from inside the app:</strong> Settings → bottom of the page → «Delete account». The app asks you to sign in with Google again, then deletes your cloud backup and your Firebase sign-in account, and wipes all local data and scheduled reminders.</li>
+  <li>PDF or Excel files you exported and saved outside the app's own storage (for example the Downloads folder) are not removed by the app; you can delete them manually.</li>
+  <li>If you can no longer access the app, use the <a href="delete-account.html">account deletion request page</a>.</li>
+</ul>
+
+<h2>Security</h2>
+<p>Your local database is encrypted, your PIN is hashed with a slow algorithm and a per-device random salt, data in transit is encrypted, and Firestore rules prevent any account from reading another account's data. No system is 100% secure, so we recommend turning on 2-step verification for your Google account and locking your device.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and we do not knowingly collect their data.</p>
+
+<h2>Your rights</h2>
+<p>You can view, export, edit and delete all your data at any time inside the app. For any question or request about your privacy, write to <a href="mailto:baqy.app.support@gmail.com">baqy.app.support@gmail.com</a>.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy when new features are added; the «Last updated» date at the top will change.</p>
+</section>
+</main>
+</body>
+</html>

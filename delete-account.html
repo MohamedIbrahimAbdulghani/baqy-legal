@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حذف الحساب - باقي | Baqy Delete Account</title>
+<style>
+  :root { --bg:#F8F6F1; --fg:#1F2A26; --muted:#5B6B65; --green:#2F6B5A; --card:#FFFFFF; --line:#E3EEE9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#10181A; --fg:#E7EFEC; --muted:#A5B4AE; --green:#5CA390; --card:#17231F; --line:#223630; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif; line-height:1.9; }
+  main { max-width:820px; margin:0 auto; padding:24px 16px 64px; }
+  header { padding:8px 0 16px; border-bottom:2px solid var(--line); margin-bottom:24px; }
+  h1 { font-size:1.7rem; color:var(--green); margin:0 0 4px; }
+  h2 { font-size:1.2rem; color:var(--green); margin:24px 0 6px; }
+  ul, ol { padding-inline-start:22px; }
+  .muted { color:var(--muted); font-size:.9rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:4px 18px 18px; margin-bottom:28px; }
+  a { color:var(--green); }
+  nav a { margin-inline-end:14px; font-weight:600; }
+  [dir="ltr"] { text-align:left; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>حذف الحساب | Delete Account</h1>
+  <p class="muted">تطبيق «باقي» (Baqy) · App: Baqy</p>
+  <nav><a href="#ar">العربية</a><a href="#en">English</a><a href="privacy.html">سياسة الخصوصية / Privacy Policy</a></nav>
+</header>
+
+<section id="ar" class="card">
+<h2>الطريقة الأسهل: من داخل التطبيق</h2>
+<ol>
+  <li>افتح تطبيق «باقي».</li>
+  <li>اذهب إلى <strong>الإعدادات</strong> ثم انزل لآخر الصفحة واختر <strong>«حذف الحساب»</strong>.</li>
+  <li>اكتب كلمة التأكيد التي يطلبها التطبيق، وسجّل الدخول بحساب جوجل نفسه عند الطلب.</li>
+</ol>
+<p>سيقوم التطبيق بحذف: نسختك الاحتياطية من السحابة، وحساب الدخول الخاص بك في Firebase، وكل بياناتك المحلية على الجهاز وتذكيراتك المجدولة. العملية نهائية ولا يمكن التراجع عنها.</p>
+
+<h2>إن لم تعد تستطيع الوصول للتطبيق</h2>
+<p>أرسل رسالة إلى <a href="mailto:baqy.app.support@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%A8%D8%A7%D9%82%D9%8A">baqy.app.support@gmail.com</a> بعنوان «طلب حذف حساب باقي» <strong>من نفس بريد جوجل الذي سجّلت به الدخول في التطبيق</strong>. سنحذف نسختك السحابية وحساب الدخول المرتبط بها خلال 30 يومًا، ونرد عليك بتأكيد.</p>
+
+<h2>ما الذي يُحذف وما الذي قد يبقى</h2>
+<ul>
+  <li><strong>يُحذف:</strong> النسخة الاحتياطية في Firestore، وحساب Firebase Authentication، وقاعدة البيانات المحلية، والرقم السري، والإعدادات، والتذكيرات المجدولة، وأي تسجيل صوتي مؤقت.</li>
+  <li><strong>قد يبقى:</strong> ملفات PDF أو Excel التي صدّرتَها بنفسك وحفظتها خارج مساحة التطبيق (مثل مجلد التنزيلات)؛ يمكنك حذفها يدويًا. كذلك يبقى حساب جوجل نفسه كما هو ولا نملك أي سيطرة عليه.</li>
+</ul>
+</section>
+
+<section id="en" class="card" dir="ltr" lang="en">
+<h2>Easiest way: inside the app</h2>
+<ol>
+  <li>Open the Baqy app.</li>
+  <li>Go to <strong>Settings</strong>, scroll to the bottom and choose <strong>«Delete account»</strong>.</li>
+  <li>Type the confirmation word the app asks for, and sign in with the same Google account when prompted.</li>
+</ol>
+<p>The app deletes your cloud backup, your Firebase sign-in account, and all your local data and scheduled reminders. This is permanent and cannot be undone.</p>
+
+<h2>If you can no longer access the app</h2>
+<p>Email <a href="mailto:baqy.app.support@gmail.com?subject=Baqy%20account%20deletion%20request">baqy.app.support@gmail.com</a> with the subject «Baqy account deletion request», <strong>from the same Google email you used to sign in to the app</strong>. We will delete your cloud backup and the linked sign-in account within 30 days and reply to confirm.</p>
+
+<h2>What is deleted and what may remain</h2>
+<ul>
+  <li><strong>Deleted:</strong> the Firestore backup, the Firebase Authentication account, the local database, the PIN, settings, scheduled reminders and any temporary voice recording.</li>
+  <li><strong>May remain:</strong> PDF or Excel files you exported yourself and saved outside the app's own storage (for example the Downloads folder); you can delete them manually. Your Google account itself is unaffected and is not under our control.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
