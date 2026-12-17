@@ -7,7 +7,7 @@
 - Track gamaeya installments and payout dates
 - Track debts, goals, subscriptions, monthly budget and remaining balance
 - Reminders, PDF/Excel export, cloud backup/restore via Google sign-in, PIN/biometric lock
-- No ads, no analytics. Arabic and English.
+- No ads, no analytics. Arabic interface.
 
 ## Pages
 - [Home](https://mohamedibrahimabdulghani.github.io/baqy-legal/): overview and features
