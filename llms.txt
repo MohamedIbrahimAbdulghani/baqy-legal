@@ -1,6 +1,6 @@
 # Baqy (باقي)
 
-> Baqy is a free Android expense-tracking app with Arabic voice entry and support for gamaeyas (rotating savings circles). Developed by Mohamed Ibrahim Abdulghani (Cairo, Egypt). Not yet released on Google Play at the time of writing.
+> Baqy is a free Android expense-tracking app with Arabic voice entry and support for gamaeyas (rotating savings circles). Developed by Mohamed Ibrahim Abdulghani (Diarb Negm, Sharqia, Egypt). Not yet released on Google Play at the time of writing.
 
 ## What it does
 - Log expenses and income by speaking Arabic, or manually
