@@ -39,12 +39,12 @@
 
 <h2>البيانات التي يتعامل معها التطبيق</h2>
 <ul>
-  <li><strong>بيانات حساب جوجل:</strong> عند تسجيل الدخول بحساب جوجل يستلم التطبيق الاسم والبريد الإلكتروني ومعرّف الحساب (UID) وصورة الملف الشخصي. تُستخدم فقط لتسجيل دخولك وربط نسختك الاحتياطية بحسابك.</li>
+  <li><strong>بيانات حساب جوجل:</strong> عند تسجيل الدخول بحساب جوجل يستلم التطبيق الاسم والبريد الإلكتروني ومعرّف حسابك وصورة الملف الشخصي. تُستخدم فقط لتسجيل دخولك وربط نسختك الاحتياطية بحسابك.</li>
   <li><strong>بياناتك المالية:</strong> المصاريف والدخل والتصنيفات والميزانيات والأهداف والتذكيرات والديون والدخل المتوقع والجمعيات. تُحفظ على جهازك في قاعدة بيانات مشفّرة.</li>
   <li><strong>النسخة الاحتياطية السحابية:</strong> يرفع التطبيق نسخة من بياناتك المذكورة أعلاه إلى Google Cloud Firestore في مساحة خاصة بحسابك، لتتمكن من استرجاعها على جهاز جديد أو بعد إعادة التثبيت. قواعد الحماية تسمح لحسابك وحده بقراءتها أو تعديلها، والنقل بين جهازك والسحابة مشفّر (HTTPS). النسخة غير مشفّرة بمفتاح خاص بك وحدك، وتُخزَّن لدى Google بحمايتها المعتادة للبيانات.</li>
   <li><strong>التسجيل الصوتي:</strong> عندما تسجّل مصروفك بالصوت (من التطبيق أو من ودجت الشاشة الرئيسية) يُرسَل التسجيل إلى نماذج Gemini من Google عبر Firebase AI Logic لتحويل كلامك إلى مصروف. يُرسَل مع الصوت أسماء التصنيفات وقواعد التصنيف التي أضفتَها (حتى 50 قاعدة) ليصنّف بدقة. لا نرسل أسماء الديون أو الجمعيات أو معاملاتك السابقة. لا يحتفظ التطبيق بالتسجيل: يُحذف الملف المؤقت من جهازك فور نجاح الحفظ، وإذا فشل الإرسال (مثلًا لانقطاع الإنترنت) يبقى مؤقتًا على جهازك حتى تعيد المحاولة أو تتجاهله. معالجة Google للتسجيل خاضعة لشروطها وسياسة الخصوصية الخاصة بها.</li>
-  <li><strong>التحقق من سلامة التطبيق:</strong> نستخدم Firebase App Check وPlay Integrity للتأكد أن الطلبات تأتي من التطبيق الأصلي، وقد ترسل هذه الخدمات إشارات أمان عن الجهاز والتطبيق ومعرّف تثبيت Firebase.</li>
-  <li><strong>على جهازك فقط:</strong> الرقم السري (PIN) يُخزَّن بصيغة مجزّأة (PBKDF2) مع قيمة عشوائية ولا يغادر جهازك أبدًا. البصمة/الوجه تتولاها خدمة النظام ولا يستلمها التطبيق. الإعدادات وعدّاد التسجيلات الصوتية اليومي يُحفظان على الجهاز.</li>
+  <li><strong>التحقق من سلامة التطبيق:</strong> نتحقق من أن الطلبات تأتي من التطبيق الأصلي عبر خدمات Google، وقد ترسل هذه الخدمات إشارات أمان عن الجهاز والتطبيق ومعرّف تثبيت.</li>
+  <li><strong>على جهازك فقط:</strong> الرقم السري (PIN) يُخزَّن على جهازك بصيغة محمية ولا يغادر جهازك أبدًا. البصمة/الوجه تتولاها خدمة النظام ولا يستلمها التطبيق. الإعدادات وعدّاد التسجيلات الصوتية اليومي يُحفظان على الجهاز.</li>
 </ul>
 
 <h2>ما لا نفعله</h2>
@@ -72,7 +72,7 @@
 </ul>
 
 <h2>الأمان</h2>
-<p>قاعدة بياناتك المحلية مشفّرة، والرقم السري مجزّأ بخوارزمية بطيئة مع قيمة عشوائية خاصة بجهازك، ونقل البيانات مشفّر، وقواعد Firestore تمنع أي حساب من قراءة بيانات حساب آخر. مع ذلك لا يوجد نظام آمن بنسبة 100%، فننصحك بتفعيل التحقق بخطوتين على حساب جوجل وبقفل الجهاز.</p>
+<p>قاعدة بياناتك المحلية مشفّرة، والرقم السري محمي على جهازك، ونقل البيانات مشفّر، وقواعد الوصول تمنع أي حساب من قراءة بيانات حساب آخر. مع ذلك لا يوجد نظام آمن بنسبة 100%، فننصحك بتفعيل التحقق بخطوتين على حساب جوجل وبقفل الجهاز.</p>
 
 <h2>الأطفال</h2>
 <p>التطبيق غير موجّه للأطفال دون 13 عامًا، ولا نجمع بياناتهم عن علم.</p>
@@ -91,12 +91,12 @@
 
 <h2>Data the app handles</h2>
 <ul>
-  <li><strong>Google account data:</strong> when you sign in with Google, the app receives your name, email address, account ID (UID) and profile photo URL. It is used only to sign you in and to tie your cloud backup to your account.</li>
+  <li><strong>Google account data:</strong> when you sign in with Google, the app receives your name, email address, account ID and profile photo URL. It is used only to sign you in and to tie your cloud backup to your account.</li>
   <li><strong>Your financial data:</strong> expenses, income, categories, budgets, goals, reminders, debts, expected income and gamaeyas. It is stored on your device in an encrypted database.</li>
   <li><strong>Cloud backup:</strong> the app uploads a copy of that data to Google Cloud Firestore, in a private area tied to your account, so you can restore it on a new device or after reinstalling. Security rules let only your signed-in account read or write it, and transfer is encrypted in transit (HTTPS). The backup is not encrypted with a key that only you hold; it is stored at Google with Google's standard protections.</li>
   <li><strong>Voice recordings:</strong> when you record an expense by voice (in the app or from the home-screen widget), the recording is sent to Google's Gemini models through Firebase AI Logic to turn your speech into an expense. Together with the audio we send your category names and the classification rules you added (up to 50) so that it can classify correctly. We do not send debt names, gamaeya names or your past transactions. The app does not keep the recording: the temporary file on your device is deleted as soon as saving succeeds; if sending fails (for example you are offline) it stays temporarily on your device until you retry or discard it. Google's processing of the audio is governed by Google's own terms and privacy policy.</li>
-  <li><strong>App integrity checks:</strong> we use Firebase App Check and Play Integrity to verify requests come from the genuine app. These services may send device and app security signals and a Firebase installation ID.</li>
-  <li><strong>Only on your device:</strong> your PIN is stored as a salted hash (PBKDF2) and never leaves your device. Fingerprint/face unlock is handled by Android and the app never receives biometric data. Settings and the daily voice-recording counter are stored on the device.</li>
+  <li><strong>App integrity checks:</strong> we verify through Google services that requests come from the genuine app. These services may send device and app security signals and an installation ID.</li>
+  <li><strong>Only on your device:</strong> your PIN is stored in a protected form on your device and never leaves it. Fingerprint/face unlock is handled by Android and the app never receives biometric data. Settings and the daily voice-recording counter are stored on the device.</li>
 </ul>
 
 <h2>What we do not do</h2>
@@ -124,7 +124,7 @@
 </ul>
 
 <h2>Security</h2>
-<p>Your local database is encrypted, your PIN is hashed with a slow algorithm and a per-device random salt, data in transit is encrypted, and Firestore rules prevent any account from reading another account's data. No system is 100% secure, so we recommend turning on 2-step verification for your Google account and locking your device.</p>
+<p>Your local database is encrypted, your PIN is protected on your device, data in transit is encrypted, and access rules prevent any account from reading another account's data. No system is 100% secure, so we recommend turning on 2-step verification for your Google account and locking your device.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and we do not knowingly collect their data.</p>
